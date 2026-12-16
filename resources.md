@@ -20,17 +20,13 @@ title-block-banner: true
 
 ### Talks/Presentations
 
-- **2026-05-08**: [Faster single-source shortest paths with negative real weights via proper hop distance](static/Gkolosi_Chousos_huang2024.pdf)
+- **2026-12-16**: [Baker-Gill-Solovay theorem](static/Chousos_BGS-theorem.pdf)
 
-  Part of the Combinatorial Optimization course of [ALMA](http://alma.di.uoa.gr/) MSc program.
+- **2026-05-08**: [Faster single-source shortest paths with negative real weights via proper hop distance](static/Gkolosi_Chousos_huang2024.pdf)
 
 - **2026-02-26**: ["Reputable List Curation from Decentralized Voting" (Crites et al., 2020) paper presentation](static/Reputable List Curation from Decentralized Voting presentation.pdf)
 
-  Part of the Cryptography course of [ALMA](http://alma.di.uoa.gr/) MSc program.
-
 - **2025-10-16**: ["New Directions in Cryptography" (Diffie & Hellman, 1976) paper presentation](https://kchousos.com/directions-cryptography/)
-  
-  Part of the Algorithms course of [ALMA](http://alma.di.uoa.gr/) MSc program.
   
 - **2025-07-07**: [OverHAuL: Harness Automation with LLMs](https://kchousos.com/overhaul-presentation)
 

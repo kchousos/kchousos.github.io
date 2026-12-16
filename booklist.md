@@ -14,9 +14,11 @@ No rating means book is in progress.
 | **Men at Arms**                       | Terry Pratchett    | ⭐⭐⭐⭐   |
 | **Feet of Clay**                      | Terry Pratchett    | ⭐⭐⭐     |
 | **The Legacy**                        | R.A. Salvatore     | ⭐⭐       |
+| **Small Things Like These**           | Claire Keegan      | ⭐⭐       |
 | **The Martian**                       | Andy Weir          |            |
 | **Debt: The First 5,000 Years**       | David Graeber      |            |
 | **A Confederacy of Dunces**           | John Kennedy Toole |            |
+
 
 # 2025
 
